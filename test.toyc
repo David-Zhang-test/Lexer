@@ -1,0 +1,21 @@
+// ToyC 示例程序
+int main() {
+    int x = 10;
+    int y = 20;
+    
+    if (x < y) {
+        return x + y;
+    } else {
+        return x - y;
+    }
+}
+
+/* 多行注释
+   测试词法分析器
+*/
+int factorial(int n) {
+    if (n <= 1) {
+        return 1;
+    }
+    return n * factorial(n - 1);
+}
